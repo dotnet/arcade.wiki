@@ -13,7 +13,6 @@ Coverage is provided by teams in Redmond and Prague and response time is expecte
 The Engineering Servicing teams strives to answer all requests, urgent or not, promptly on all channels. If you wish to highlight an urgent issue, please additionally communicate over these channels.
 
 - Email .NET Core Engineering HOT dncenghot@microsoft.com
-- Mention @dotnet/dncenghot  in your GitHub PR/issue
 
 ## Escalation
 The escalation path is directly with managers.
